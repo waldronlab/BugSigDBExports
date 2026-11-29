@@ -27,6 +27,8 @@ test_that("taxonLeaf strips the rank prefix from every lineage form", {
 
 # The hourly and release exports build the GMT files with the installed
 # bugsigdbr, so a release would ship wrong GMT files if it can't read these.
+# This test is meant to stop release-bugsigdb.yml until Bioconductor devel
+# has bugsigdbr 1.21.1 or later (waldronlab/bugsigdbr#84, #77).
 signatures <- function(lin, ...)
 {
     bsdb <- data.frame(Study = "Study 1", Experiment = "Experiment 1",
