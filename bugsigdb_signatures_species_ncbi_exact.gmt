@@ -1,4 +1,4 @@
-# BugSigDB 2026-12-15_15:02_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
+# BugSigDB 2026-12-15_16:03_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
 bsdb:83/1/1_Obesity:before-surgery_vs_after-surgery_UP	NA	40214	105841	159	410072	853	833	860	1579	173	1598	1768	53461	300	1282	500	160	29348
 bsdb:83/1/2_Obesity:before-surgery_vs_after-surgery_DOWN	NA	69218	28901	621	39778	29466
 bsdb:84/1/1_Obesity:after-surgery_vs_lean-controls_UP	NA	69218	29466	621
@@ -3831,10 +3831,11 @@ bsdb:37428087/5/2_Breed:Healthy-American-Shorthair-(MH)_vs_Healthy-British-Short
 bsdb:37428087/6/1_Diarrhea:Acutely-diarrheic-American-Shorthair-cats-(MD)_vs_Healthy-American-Shorthair-(MH)_UP	NA	370804	2699758	2793154
 bsdb:37428087/6/2_Diarrhea:Acutely-diarrheic-American-Shorthair-cats-(MD)_vs_Healthy-American-Shorthair-(MH)_DOWN	NA	3030912
 bsdb:37430354/1/2_Breast-cancer:Adjacent-normal-(NAT)_vs_Normal_DOWN	NA	238015	435	1597	29446
+bsdb:37430354/2/2_Breast-cancer:Tumor-breast-tissues-(Tumor)_vs_Normal_DOWN	NA	435	1597	238015	29446
 bsdb:37430354/9/1_Breast-cancer:Breast-tissues-predisposed-to-cancer_vs_Breast-tissues-not-predisposed-to-cancer_DOWN	NA	435
-bsdb:37430354/10/1_Breast-cancer,Ethnic-group:Caucasian-(White)_vs_African-American-(AA)_UP	NA	435	238015	1597	29446
+bsdb:37430354/10/1_Breast-cancer,Ethnic-group:African-American-(AA)_vs_Caucasian-(White)_UP	NA	435	238015	1597	29446
 bsdb:37430354/11/1_Breast-cancer:Parous_vs_Nulliparous_DOWN	NA	435	238015	1597	29446
-bsdb:37430354/12/1_Breast-cancer:Breastfed_vs_Never-breastfed_UP	NA	238015	1597	29446
+bsdb:37430354/12/1_Breast-cancer:Breastfed_vs_Never-breastfed_DOWN	NA	238015	1597	29446
 bsdb:37430354/13/1_Breast-cancer:Higher-age_vs_Lower-age_DOWN	NA	435	29446	238015	1597
 bsdb:37430354/14/1_Breast-cancer:Higher-age-at-first-birth_vs_Lower-age-at-first-birth_UP	NA	435
 bsdb:37438797/1/1_COVID-19:Severe-COVID-19_vs_Moderate-COVID-19_UP	NA	1351
@@ -4739,7 +4740,6 @@ bsdb:38548910/1/1_Vulvovaginitis:Vulvovaginal-symptoms_vs_Non-vulvovaginal-sympt
 bsdb:38548910/1/2_Vulvovaginitis:Vulvovaginal-symptoms_vs_Non-vulvovaginal-symptoms-(control)_DOWN	NA	33033
 bsdb:38551926/6/1_Body-height:High-Height_vs_Low-Height_UP	NA	39488
 bsdb:38551926/7/2_Body-mass-index:High-Body-Mass-Index_vs_Low-Body-Mass-Index_DOWN	NA	39488	39496	33038
-bsdb:38575862/3/2_Stress-urinary-incontinence:Stress-Urinary-Incontinence-(SUI)_vs_Non--Stress-Urinary-Incontinence-(Non-SUI)_DOWN	NA	1591
 bsdb:38582855/1/1_Parkinson's-disease:Cognitively-Unimpaired-PD-(PD-NC)_vs_Control-Subjects_UP	NA	1671661	1940338	290054	1946507	2613924	573	357276	1806836
 bsdb:38582855/1/2_Parkinson's-disease:Cognitively-Unimpaired-PD-(PD-NC)_vs_Control-Subjects_DOWN	NA	1235800	3068309
 bsdb:38582855/2/2_Cognitive-impairment:Mild-Cognitive-Impairment-PD_vs_Cognitively-Unimpaired-PD-(PD-NC)_DOWN	NA	239935
@@ -6522,6 +6522,8 @@ bsdb:40764790/7/1_Dementia:Positive-association-with-Alzheimer’s-patients-with
 bsdb:40764790/8/1_Dementia:Positive-association-with-Alzheimer’s-patients-with-moderate-to-severe-Dementia_vs_Negative-association-with-Alzheimer’s-patients-with-moderate-to-severe-Dementia_UP	NA	1263031
 bsdb:40768832/2/1_Hippocampal-fissure-volume:SED-(Sedentary-Controls)_vs_RUN-(Moderate-Runners)_UP	NA	42322	39497	1898203	297314
 bsdb:40768832/2/2_Hippocampal-fissure-volume:SED-(Sedentary-Controls)_vs_RUN-(Moderate-Runners)_DOWN	NA	242643
+bsdb:40790160/1/1_Lactobacillus:Non-Lactobacillus-dominant-(NLD)-uterine-group---B2_vs_Lactobacillus-dominant-(LD)-uterine-group---B1_UP	NA	1428	32644	521189	77133
+bsdb:40790160/1/2_Lactobacillus:Non-Lactobacillus-dominant-(NLD)-uterine-group---B2_vs_Lactobacillus-dominant-(LD)-uterine-group---B1_DOWN	NA	169973	33050	1111130	189691	82135	28130	217090	386414	366543	362076	28135	86473	384	88431	338954	330920	147802	457412
 bsdb:40790469/1/1_Pulmonary-tuberculosis:Pulmonary-tuberculosis-(PTB)-group_vs_Healthy-control-(HC)-group_UP	NA	1659	2047	43675	1156431	2382163	1234680	1759399
 bsdb:40790469/1/2_Pulmonary-tuberculosis:Pulmonary-tuberculosis-(PTB)-group_vs_Healthy-control-(HC)-group_DOWN	NA	199	327575	1019	39950	502	33033	52227	28137	28135	69823	158	58231	221027	53419	69710	2820817	2563662	1643513	2866570	2545799	1659192	120682	2708117
 bsdb:40790469/2/1_Pulmonary-tuberculosis:Oral-samples-(OS)-in-PTB-group_vs_Tracheal-Carina-(TC)-samples-in-PTB-group_UP	NA	1655	544580	706438	47671	172042	1305

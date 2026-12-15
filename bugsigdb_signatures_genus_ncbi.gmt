@@ -1,4 +1,4 @@
-# BugSigDB 2026-12-15_15:02_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
+# BugSigDB 2026-12-15_16:03_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
 bsdb:83/1/1_Obesity:before-surgery_vs_after-surgery_UP	NA	469	207244	29521	33042	3569723	216851	832	848	209	1578	171	2742598	1763	53460	3236654	1279	499	157	3025755	5782	40637
 bsdb:83/1/2_Obesity:before-surgery_vs_after-surgery_DOWN	NA	544	547	590	620	29465	5140
 bsdb:84/1/1_Obesity:after-surgery_vs_lean-controls_UP	NA	547	29465	620
@@ -8159,7 +8159,7 @@ bsdb:37428087/7/2_Diarrhea:Acutely-diarrheic-British-Shorthair-cats-(BD)_vs_Heal
 bsdb:37430354/1/1_Breast-cancer:Adjacent-normal-(NAT)_vs_Normal_UP	NA	48736
 bsdb:37430354/1/2_Breast-cancer:Adjacent-normal-(NAT)_vs_Normal_DOWN	NA	434	2767888	2759736	338
 bsdb:37430354/2/1_Breast-cancer:Tumor-breast-tissues-(Tumor)_vs_Normal_UP	NA	48736
-bsdb:37430354/2/2_Breast-cancer:Tumor-breast-tissues-(Tumor)_vs_Normal_DOWN	NA	434	2767888
+bsdb:37430354/2/2_Breast-cancer:Tumor-breast-tissues-(Tumor)_vs_Normal_DOWN	NA	434	2767888	2759736	338
 bsdb:37430354/3/1_Breast-cancer:Adjacent-normal-(NAT)_vs_Normal_DOWN	NA	2767888
 bsdb:37430354/4/1_Breast-cancer:Tumor_vs_Normal_DOWN	NA	434	2767888
 bsdb:37430354/4/2_Breast-cancer:Tumor_vs_Normal_UP	NA	48736
@@ -8172,9 +8172,9 @@ bsdb:37430354/7/2_Breast-cancer:NAT_vs_Normal_UP	NA	48736
 bsdb:37430354/8/1_Breast-cancer:Tumor_vs_Normal_DOWN	NA	434	2767888
 bsdb:37430354/8/2_Breast-cancer:Tumor_vs_Normal_UP	NA	48736
 bsdb:37430354/9/1_Breast-cancer:Breast-tissues-predisposed-to-cancer_vs_Breast-tissues-not-predisposed-to-cancer_DOWN	NA	434
-bsdb:37430354/10/1_Breast-cancer,Ethnic-group:Caucasian-(White)_vs_African-American-(AA)_UP	NA	434	2767888	2759736	338
+bsdb:37430354/10/1_Breast-cancer,Ethnic-group:African-American-(AA)_vs_Caucasian-(White)_UP	NA	434	2767888	2759736	338
 bsdb:37430354/11/1_Breast-cancer:Parous_vs_Nulliparous_DOWN	NA	434	2767888	2759736	338
-bsdb:37430354/12/1_Breast-cancer:Breastfed_vs_Never-breastfed_UP	NA	2767888	2759736	338
+bsdb:37430354/12/1_Breast-cancer:Breastfed_vs_Never-breastfed_DOWN	NA	2767888	2759736	338
 bsdb:37430354/13/1_Breast-cancer:Higher-age_vs_Lower-age_DOWN	NA	434	338	2767888	2759736
 bsdb:37430354/14/1_Breast-cancer:Higher-age-at-first-birth_vs_Lower-age-at-first-birth_UP	NA	434
 bsdb:37432374/1/1_Cervix-erosion:Short-Cervix-Length_vs_Control_UP	NA	41275	286	83618	1279	1443919
@@ -9720,7 +9720,7 @@ bsdb:38575862/1/2_Stress-urinary-incontinence:Stress-Urinary-Incontinence-(SUI)_
 bsdb:38575862/2/1_Stress-urinary-incontinence:Stress-Urinary-Incontinence-(SUI)_vs_Non--Stress-Urinary-Incontinence-(Non-SUI)_UP	NA	838	150022	1301	39948
 bsdb:38575862/2/2_Stress-urinary-incontinence:Stress-Urinary-Incontinence-(SUI)_vs_Non--Stress-Urinary-Incontinence-(Non-SUI)_DOWN	NA	1578
 bsdb:38575862/3/1_Stress-urinary-incontinence:Stress-Urinary-Incontinence-(SUI)_vs_Non--Stress-Urinary-Incontinence-(Non-SUI)_UP	NA	838	1301	906	39948	2723	150022
-bsdb:38575862/3/2_Stress-urinary-incontinence:Stress-Urinary-Incontinence-(SUI)_vs_Non--Stress-Urinary-Incontinence-(Non-SUI)_DOWN	NA	1578	1386
+bsdb:38575862/3/2_Stress-urinary-incontinence:Stress-Urinary-Incontinence-(SUI)_vs_Non--Stress-Urinary-Incontinence-(Non-SUI)_DOWN	NA	1578
 bsdb:38582855/1/1_Parkinson's-disease:Cognitively-Unimpaired-PD-(PD-NC)_vs_Control-Subjects_UP	NA	244127	1678	1730	216851	1649459	596767	570	2172	909656
 bsdb:38582855/1/2_Parkinson's-disease:Cognitively-Unimpaired-PD-(PD-NC)_vs_Control-Subjects_DOWN	NA	1485	838	1501226	841
 bsdb:38582855/2/1_Cognitive-impairment:Mild-Cognitive-Impairment-PD_vs_Cognitively-Unimpaired-PD-(PD-NC)_UP	NA	1301
@@ -12936,6 +12936,8 @@ bsdb:40783398/2/2_Response-to-diet:Mice-after-high-fiber-diet-(post-diet)_vs_Mic
 bsdb:40783398/3/1_Response-to-diet:Normal-diet_vs_High-fat-+-High-fiber-diets_UP	NA	239759	283168	577310	49082
 bsdb:40783398/4/1_Response-to-diet:High-fiber-diet_vs_High-fat-+-Normal-diets_UP	NA	375288	816	1485	1678	35832
 bsdb:40783398/5/1_Response-to-diet:High-fat-diet_vs_High-fiber-+-Normal-diets_UP	NA	133925	561	1350	872	1357	1578	244127	574697	580024	292632	1279	1730
+bsdb:40790160/1/1_Lactobacillus:Non-Lactobacillus-dominant-(NLD)-uterine-group---B2_vs_Lactobacillus-dominant-(LD)-uterine-group---B1_UP	NA	150247	374	469	40323	12916	1386	2733	1743	106589	1379908	1632780	162027
+bsdb:40790160/1/2_Lactobacillus:Non-Lactobacillus-dominant-(NLD)-uterine-group---B2_vs_Lactobacillus-dominant-(LD)-uterine-group---B1_DOWN	NA	848	59732	149698	165697	165779	838	1654719	1506553	44249	1380	2767327	572511	265	292632	2974257	1549619	129337	68	2974251	279	194	379	189330	281915	77674	13687	1578	169215	1263
 bsdb:40790469/1/1_Pulmonary-tuberculosis:Pulmonary-tuberculosis-(PTB)-group_vs_Healthy-control-(HC)-group_UP	NA	1654	32207	1301
 bsdb:40790469/1/2_Pulmonary-tuberculosis:Pulmonary-tuberculosis-(PTB)-group_vs_Healthy-control-(HC)-group_DOWN	NA	194	1016	39948	32257	543311	838	2974251	970	157	416916
 bsdb:40790469/2/1_Pulmonary-tuberculosis:Oral-samples-(OS)-in-PTB-group_vs_Tracheal-Carina-(TC)-samples-in-PTB-group_UP	NA	1654	47670	32207	1301
