@@ -1,4 +1,4 @@
-# BugSigDB 2026-12-16_07:02_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
+# BugSigDB 2026-12-16_08:01_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
 bsdb:83/1/1_Obesity:before-surgery_vs_after-surgery_UP	NA	Acinetobacter	Anaerostipes	Brachyspira	Coprococcus	Allocoprococcus	Faecalibacterium	Fibrobacter	Fusobacterium	Helicobacter	Lactobacillus	Leptospira	Limosilactobacillus	Mycobacterium	Nakamurella	Ectopseudomonas	Staphylococcus	Thermomicrobium	Treponema	Thomasclavelia	Dictyostelium	Epidinium
 bsdb:83/1/2_Obesity:before-surgery_vs_after-surgery_DOWN	NA	Citrobacter	Enterobacter	Salmonella	Shigella	Veillonella	Neurospora
 bsdb:84/1/1_Obesity:after-surgery_vs_lean-controls_UP	NA	Enterobacter	Veillonella	Shigella
@@ -8292,6 +8292,7 @@ bsdb:37591024/2/1_Vulvar-Lichen-Sclerosus:Lichen-Sclerosus-(LS)_vs_Non-affected-
 bsdb:37591024/2/2_Vulvar-Lichen-Sclerosus:Lichen-Sclerosus-(LS)_vs_Non-affected-controls_DOWN	NA	Fastidiosipila	Oligella	Jonquetella	Weeksella	Moryella
 bsdb:37591024/3/1_Vulvar-Lichen-Sclerosus:Lichen-Sclerosus-(LS)_vs_Non-affected-controls_UP	NA	Terrisporobacter	Olsenella	Butyrivibrio
 bsdb:37591024/3/2_Vulvar-Lichen-Sclerosus:Lichen-Sclerosus-(LS)_vs_Non-affected-controls_DOWN	NA	Bacteroides	Megasphaera
+bsdb:37591872/1/1_Spontaneous-preterm-birth:Women-who-had-spontaneous-preterm-birth-(sPTB)_vs_Women-who-had-term-birth-(TB)_UP	NA	Gardnerella	Atopobium	Megasphaera
 bsdb:37591927/1/1_Cesarean-section:C-section_vs_vaginal-delivery-without-intrapartum-antibiotics_DOWN	NA	Escherichia	Shigella	Lactobacillus	Enterococcus
 bsdb:37591927/1/2_Cesarean-section:C-section_vs_vaginal-delivery-without-intrapartum-antibiotics_UP	NA	Cutibacterium	Bradyrhizobium
 bsdb:37593638/1/1_Respiratory-tract-infectious-disease:respiratory-tract-infection(baseline)_vs_healthy-controls_UP	NA	Megamonas	Streptococcus
@@ -13306,6 +13307,14 @@ bsdb:40915037/3/1_Abnormal-sperm-morphology:Abnormal-spermiogram_vs_Normal-sperm
 bsdb:40915037/3/2_Abnormal-sperm-morphology:Abnormal-spermiogram_vs_Normal-spermiogram_DOWN	NA	Prevotella	Dialister	Fusobacterium
 bsdb:40917924/1/1_Hepatic-steatosis:Severe-steatosis-(CAP-≥302-dB/m)_vs_Non-severe-steatosis-(CAP-<302-dB/m)_UP	NA	Streptococcus
 bsdb:40917924/1/2_Hepatic-steatosis:Severe-steatosis-(CAP-≥302-dB/m)_vs_Non-severe-steatosis-(CAP-<302-dB/m)_DOWN	NA	Akkermansia	Alistipes	Ihubacter	Sporobacter	Neglectibacter
+bsdb:40917924/2/1_Hepatic-steatosis:Higher-steatosis-(CAP)_vs_Lower-steatosis-(CAP)_UP	NA	Agathobacter	Streptococcus
+bsdb:40917924/2/2_Hepatic-steatosis:Higher-steatosis-(CAP)_vs_Lower-steatosis-(CAP)_DOWN	NA	Akkermansia	Alistipes	Colidextribacter	Ihubacter	Intestinimonas	Methanobrevibacter	Neglectibacter	Oscillibacter	Sporobacter
+bsdb:40917924/3/1_Metformin:Metformin-users_vs_Metformin-non-users_UP	NA	Escherichia	Shigella
+bsdb:40917924/3/2_Metformin:Metformin-users_vs_Metformin-non-users_DOWN	NA	Intestinibacter	Romboutsia
+bsdb:40917924/5/1_Gut-microbiome-measurement:Bact2-enterotype_vs_Prevotella-(Prev)-enterotype_UP	NA	Blautia	Enterocloster	Escherichia	Shigella
+bsdb:40917924/5/2_Gut-microbiome-measurement:Bact2-enterotype_vs_Prevotella-(Prev)-enterotype_DOWN	NA	Romboutsia	Methanobrevibacter	Lachnospira	Paraprevotella	Sporobacter	Prevotella	Bariatricus
+bsdb:40917924/6/1_Gut-microbiome-measurement:Bact2-enterotype_vs_Ruminococcus-(Rum)-enterotype_UP	NA	Blautia	Enterocloster	Anaerotignum	Streptococcus
+bsdb:40917924/6/2_Gut-microbiome-measurement:Bact2-enterotype_vs_Ruminococcus-(Rum)-enterotype_DOWN	NA	Akkermansia	Mediterraneibacter	Romboutsia	Methanobrevibacter	Coprococcus	Lachnospira	Alistipes	Neglectibacter	Oscillibacter	Colidextribacter	Sporobacter	Ihubacter	Desulfovibrio
 bsdb:40919785/1/1_Treatment:Rifaximin-(Rif)_vs_Control-(Con)_DOWN	NA	Alistipes	Atopostipes	Corynebacterium	Desulfovibrio	Facklamia	Lachnoclostridium	Lactobacillus	Sporosarcina	Staphylococcus
 bsdb:40919785/1/2_Treatment:Rifaximin-(Rif)_vs_Control-(Con)_UP	NA	Citrobacter	Colidextribacter	Faecalibaculum	Klebsiella
 bsdb:40919785/2/1_Acute-pancreatitis:Caerulein+-Bombesin+-Rifaximin-group_vs_Caerulein+-Bombesin-group_DOWN	NA	Akkermansia	Alistipes	Alloprevotella	Bifidobacterium	Saccharimonas (SeqCode)	Desulfovibrio	Enterococcus
