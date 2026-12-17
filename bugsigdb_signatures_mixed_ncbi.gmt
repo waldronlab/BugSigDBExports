@@ -1,4 +1,4 @@
-# BugSigDB 2026-12-17_14:03_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
+# BugSigDB 2026-12-17_15:02_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
 bsdb:83/1/1_Obesity:before-surgery_vs_after-surgery_UP	NA	40214	207244	105841	159	33042	410072	216851	853	833	860	209	1579	173	1598	1768	53461	300	1282	500	160	29348	5782	40637
 bsdb:83/1/2_Obesity:before-surgery_vs_after-surgery_DOWN	NA	544	547	69218	590	28901	621	29465	39778	29466	5140
 bsdb:84/1/1_Obesity:after-surgery_vs_lean-controls_UP	NA	69218	29466	621
@@ -13425,6 +13425,8 @@ bsdb:39944406/5/1_Blastocystis-hominis-infectious-disease:Blastocystis-positive-
 bsdb:39944406/5/2_Blastocystis-hominis-infectious-disease:Blastocystis-positive-individuals_vs_Blastocystis-negative-individuals_DOWN	NA	2	816	815	976	171549	200643	84992	201174
 bsdb:39948426/1/1_Hemifacial-microsomia:Craniofacial-microsomia--(CFM)-group_vs_Control-(Ctrl)_UP	NA	838	1016	1716	1654	194	29547	201174	32207	203691
 bsdb:39948426/1/2_Hemifacial-microsomia:Craniofacial-microsomia--(CFM)-group_vs_Control-(Ctrl)_DOWN	NA	836	1239	724	1378	1301	200940
+bsdb:39948426/3/1_Hemifacial-microsomia:More-severe-craniofacial-microsomia-(CFM)-group-(Type-IIB-III)_vs_Less-severe-craniofacial-microsomia-(CFM)-group-(Type-I-IIA)_UP	NA	482	724	836	1283313	713	375288	216851	1506553
+bsdb:39948426/3/2_Hemifacial-microsomia:More-severe-craniofacial-microsomia-(CFM)-group-(Type-IIB-III)_vs_Less-severe-craniofacial-microsomia-(CFM)-group-(Type-I-IIA)_DOWN	NA	32067	838
 bsdb:39950489/1/1_Response-to-opioid:Female-offspring-prenatally-exposed-to-opioids-group-(MSAL_F)_vs_Female-offspring-prenatally-exposed-to-saline-group-(CSAL_F)_UP	NA	39497	877420	1578	2039302	1501226	1263
 bsdb:39950489/1/2_Response-to-opioid:Female-offspring-prenatally-exposed-to-opioids-group-(MSAL_F)_vs_Female-offspring-prenatally-exposed-to-saline-group-(CSAL_F)_DOWN	NA	816	580024	39496	2767887	1485
 bsdb:39950489/2/1_Response-to-opioid:Male-offspring-prenatally-exposed-to-opioids-group-(MSAL_M)_vs_Male-offspring-prenatally-exposed-to-saline-group-(CSAL_M)_UP	NA	1283313	1918540	283168	1427376	1506577	877420
@@ -16799,10 +16801,12 @@ bsdb:42463816/2/2_Colorectal-cancer:CRC-patients-(Cohort-1)_vs_Independent-healt
 bsdb:42463816/3/1_Colorectal-cancer:CRC-patients-(Cohort-1)_vs_Healthy-relatives-(Cohort-2)_UP	NA	76859	341694	218538	39950
 bsdb:42463816/4/1_Colorectal-cancer:CRC-patients-(Cohort-1)_vs_Independent-healthy-individuals-(Cohort-3)_UP	NA	76859	341694	218538	39950
 bsdb:42463816/4/2_Colorectal-cancer:CRC-patients-(Cohort-1)_vs_Independent-healthy-individuals-(Cohort-3)_DOWN	NA	180332
-bsdb:42513897/1/1_Colorectal-health:Colorectal-cancer-patients_vs_Healthy-controls-group_UP	NA	1224	32066	848	283168	543311	150022	3025755
-bsdb:42513897/1/2_Colorectal-health:Colorectal-cancer-patients_vs_Healthy-controls-group_DOWN	NA	1407607	1263	28050	508459	84111
-bsdb:42513897/2/1_Colorectal-health:Colorectal-cancer-patients_vs_Healthy-controls-group_UP	NA	544645	1485
-bsdb:42513897/2/2_Colorectal-health:Colorectal-cancer-patients_vs_Healthy-controls-group_DOWN	NA	1547	1301	216816	28050	2518605
+bsdb:42513897/1/1_Colorectal-cancer:Colorectal-cancer-patients_vs_Healthy-controls-group_UP	NA	1224	32066	848	283168	543311	150022	3025755	1769710
+bsdb:42513897/1/2_Colorectal-cancer:Colorectal-cancer-patients_vs_Healthy-controls-group_DOWN	NA	1407607	1263	28050	508459	84111
+bsdb:42513897/3/1_Colorectal-cancer:Colorectal-cancer-patients_vs_Healthy-controls-group_UP	NA	976	201174	29547	1817	32067	194	209	32207	1164882
+bsdb:42513897/3/2_Colorectal-cancer:Colorectal-cancer-patients_vs_Healthy-controls-group_DOWN	NA	1117	200795	157	265975	286	2093825
+bsdb:42513897/4/1_Colorectal-cancer:Colorectal-cancer-patients_vs_Healthy-controls-group_UP	NA	482	838	1578	1262815
+bsdb:42513897/4/2_Colorectal-cancer:Colorectal-cancer-patients_vs_Healthy-controls-group_DOWN	NA	186803
 bsdb:42519705/1/1_Response-to-lithium-ion:Patients-treated-with-lithium-(Li-treated-patients)_vs_Patients-treated-with-other-mood-stabilizers-(Others)_UP	NA	946234	158846	909929	1506577
 bsdb:42519705/1/2_Response-to-lithium-ion:Patients-treated-with-lithium-(Li-treated-patients)_vs_Patients-treated-with-other-mood-stabilizers-(Others)_DOWN	NA	201174	84999	84998	1473205
 bsdb:42519705/2/1_Response-to-lithium-ion:Lithium-responders-(LiR)_vs_Patients-treated-with-other-mood-stabilizers-(Others)_UP	NA	183925	2159	2158	28890	2177
