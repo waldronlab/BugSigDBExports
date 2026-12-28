@@ -1,4 +1,4 @@
-# BugSigDB 2026-12-28_18:02_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
+# BugSigDB 2026-12-28_19:02_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
 bsdb:83/1/1_Obesity:before-surgery_vs_after-surgery_UP	NA	40214	207244	105841	159	33042	410072	216851	853	833	860	209	1579	173	1598	1768	53461	300	1282	500	160	29348	5782	40637
 bsdb:83/1/2_Obesity:before-surgery_vs_after-surgery_DOWN	NA	544	547	69218	590	28901	621	29465	39778	29466	5140
 bsdb:84/1/1_Obesity:after-surgery_vs_lean-controls_UP	NA	69218	29466	621
@@ -8942,7 +8942,7 @@ bsdb:37127667/2/2_Breast-cancer:Breast-cancer-cases_vs_Non-cancer-controls_DOWN	
 bsdb:37127667/3/1_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_UP	NA	1283313	838	1378	970	906	848	724	32067	1301	1654
 bsdb:37127667/3/2_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_DOWN	NA	1654	416916	830	1016	142586	848	117563	724	1164882	906	187326	482	495	33053	836	1660	228604	152509	77133	1301	1019
 bsdb:37127667/4/1_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_UP	NA	194	43996	1898207	848	482	33053	1301
-bsdb:37127667/4/2_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_DOWN	NA	117563	1164882	86331	39948
+bsdb:37127667/4/2_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_DOWN	NA	117563	1164882	86331	39948	29465
 bsdb:37127667/5/1_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_UP	NA	848
 bsdb:37127667/7/1_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_UP	NA	671218
 bsdb:37127667/8/1_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_UP	NA	671218
@@ -8952,10 +8952,9 @@ bsdb:37127667/12/1_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_DOW
 bsdb:37127667/14/1_Breast-cancer:Breast-cancer-cases_vs_Non-cancer-controls_UP	NA	1016	77133
 bsdb:37127667/14/2_Breast-cancer:Breast-cancer-cases_vs_Non-cancer-controls_DOWN	NA	1898207
 bsdb:37127667/15/1_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_UP	NA	848	1378	1164882	838	28132	1660	1301
-bsdb:37127667/15/2_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_DOWN	NA	1654	55565	830	1898207	142586	848	117563	724	1164882	482	33053	265975	1660	970	1301	195950	152509	77133
+bsdb:37127667/15/2_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_DOWN	NA	1654	55565	830	1898207	142586	848	117563	724	1164882	482	33053	265975	1660	970	1301	195950	152509	1016
 bsdb:37127667/16/1_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_UP	NA	1898207	848	1301	29465	1654	1716	194	43996
-bsdb:37127667/16/2_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_DOWN	NA	1164882	1654	86331	1016	1283313	724
-bsdb:37127667/17/1_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_UP	NA	724
+bsdb:37127667/16/2_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_DOWN	NA	1164882	1654	86331	1016	1283313	724	1380
 bsdb:37127667/19/1_Breast-cancer:Breast-cancer-cases_vs_Non-cancer-controls_UP	NA	1016	77133
 bsdb:37127667/19/2_Breast-cancer:Breast-cancer-cases_vs_Non-cancer-controls_DOWN	NA	1898207
 bsdb:37127667/20/1_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_UP	NA	1378	1380	195950	59735	848
@@ -16490,6 +16489,8 @@ bsdb:41975253/3/2_Endometrial-cancer:Endometrial-cancer-(EC)-cases_vs_Controls_D
 bsdb:41975253/4/1_Endometrial-cancer:Endometrial-cancer-(EC)-cases_vs_Controls_UP	NA	106588	2173	39950	823	626940	1870988	29391	2093857	131111	1653434	544645	386414	1965547	3062497	29347	2050	1535
 bsdb:41989195/1/1_Cervical-squamous-cell-carcinoma:Women-with-Cervical-Squamous-Cell-Carcinoma_vs_Combination-of--women-with-normal-cervical-histology-and-women-with-cervical-intraepithelial-neoplasia_UP	NA	162289	836	165779	838	168808
 bsdb:41989195/2/1_Cervical-intraepithelial-neoplasia:Women-with-cervical-intraepithelial-neoplasia_vs_Combination-of--women-with-normal-cervical-histology-and-women-with-Cervical-Squamous-Cell-Carcinoma_UP	NA	1380
+bsdb:41989195/3/1_Cervical-squamous-cell-carcinoma,Cervical-intraepithelial-neoplasia:Women-with-normal-cervical-histology_vs_Combination-of-Women-with-cervical-intraepithelial-neoplasia-and-women-with-Cervical-Squamous-Cell-Carcinoma_UP	NA	1578
+bsdb:41989195/4/1_Urinary-pH-measurement:Women-with-normal-cervical-histology-and-abnormal-vaginal-pH-levels_vs_Women-with-normal-cervical-histology-and-normal-vaginal-pH-levels_UP	NA	1375	286	13687	2129	165779
 bsdb:41993915/1/1_Nausea-and-vomiting:Positive-correlation-in-Parkinson's-disease-(PD)-patients-with-vomiting-or-nausea_vs_Negative-correlation-in-Parkinson's-disease-(PD)-patients-with-vomiting-or-nausea_UP	NA	1965631	209880	39777
 bsdb:41993915/1/2_Nausea-and-vomiting:Positive-correlation-in-Parkinson's-disease-(PD)-patients-with-vomiting-or-nausea_vs_Negative-correlation-in-Parkinson's-disease-(PD)-patients-with-vomiting-or-nausea_DOWN	NA	214856	1673721
 bsdb:41993915/2/1_Feeding-difficulties:Positive-correlation-in-Parkinson's-disease-(PD)-patients-with-difficulty-swallowing_vs_Negative-correlation-in-Parkinson's-disease-(PD)-patients-with-difficulty-swallowing_UP	NA	33038
