@@ -1,4 +1,4 @@
-# BugSigDB 2026-12-28_19:02_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
+# BugSigDB 2026-12-28_20:01_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
 bsdb:83/1/1_Obesity:before-surgery_vs_after-surgery_UP	NA	207244	33042	216851	209	5782	40637
 bsdb:83/1/2_Obesity:before-surgery_vs_after-surgery_DOWN	NA	544	547	590	29465	5140
 bsdb:501/1/1_Endometriosis:One-(1)-Stage-III-Endometriosis-patient_vs_Women-scheduled-for-laparoscopic-surgery-for-benign-uterine/-ovarian-conditions-as-well-as-women-with-Stage-I-or-Stage-II-endometriosis_UP	NA	35829	222	1193324	174708	244127	816	580596	100883	33042	946234	1578	375288	1743	168808	1279	191303
@@ -6450,6 +6450,7 @@ bsdb:37127667/15/1_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_
 bsdb:37127667/15/2_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_DOWN	NA	1654	830	848	117563	724	1164882	482	265975	970	1301	195950	1016
 bsdb:37127667/16/1_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_UP	NA	848	1301	29465	1654	1716	194	43996
 bsdb:37127667/16/2_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_DOWN	NA	1164882	1654	86331	1016	1283313	724	1380
+bsdb:37127667/17/1_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_UP	NA	848
 bsdb:37127667/19/1_Breast-cancer:Breast-cancer-cases_vs_Non-cancer-controls_UP	NA	1016
 bsdb:37127667/20/1_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_UP	NA	1378	1380	195950	59735	848
 bsdb:37127667/20/2_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_DOWN	NA	1654	724	1164882	32067	482	970
@@ -9359,10 +9360,10 @@ bsdb:39944406/5/1_Blastocystis-hominis-infectious-disease:Blastocystis-positive-
 bsdb:39944406/5/2_Blastocystis-hominis-infectious-disease:Blastocystis-positive-individuals_vs_Blastocystis-negative-individuals_DOWN	NA	816
 bsdb:39948426/1/1_Hemifacial-microsomia:Craniofacial-microsomia-(CFM)-group_vs_Healthy-control-(Ctrl)_UP	NA	838	1016	1716	1654	194	32207
 bsdb:39948426/1/2_Hemifacial-microsomia:Craniofacial-microsomia-(CFM)-group_vs_Healthy-control-(Ctrl)_DOWN	NA	836	724	1378	1301
-bsdb:39948426/3/1_Hemifacial-microsomia:Craniofacial-microsomia-(CFM)-patients-with-temporomandibular-joint-(TMJ)-dysfunction-(Type-IIB-III)_vs_Craniofacial-microsomia-(CFM)-patients-without-temporomandibular-joint-(TMJ)-dysfunction-(Type-I-IIA)_UP	NA	482	724	836	1283313	713	375288	216851	1506553
-bsdb:39948426/3/2_Hemifacial-microsomia:Craniofacial-microsomia-(CFM)-patients-with-temporomandibular-joint-(TMJ)-dysfunction-(Type-IIB-III)_vs_Craniofacial-microsomia-(CFM)-patients-without-temporomandibular-joint-(TMJ)-dysfunction-(Type-I-IIA)_DOWN	NA	32067	838
-bsdb:39948426/4/1_Hemifacial-microsomia:Positive-correlation-with-Pruzansky-Kaban-classification-(type)_vs_Negative-correlation-with-Pruzansky-Kaban-classification-(type)_UP	NA	482	836
-bsdb:39948426/4/2_Hemifacial-microsomia:Positive-correlation-with-Pruzansky-Kaban-classification-(type)_vs_Negative-correlation-with-Pruzansky-Kaban-classification-(type)_DOWN	NA	838	32257
+bsdb:39948426/3/1_Temporomandibular-joint-disorder:Craniofacial-microsomia-(CFM)-patients-with-temporomandibular-joint-(TMJ)-dysfunction-(Type-IIB-III)_vs_Craniofacial-microsomia-(CFM)-patients-without-temporomandibular-joint-(TMJ)-dysfunction-(Type-I-IIA)_UP	NA	482	724	836	1283313	713	375288	216851	1506553
+bsdb:39948426/3/2_Temporomandibular-joint-disorder:Craniofacial-microsomia-(CFM)-patients-with-temporomandibular-joint-(TMJ)-dysfunction-(Type-IIB-III)_vs_Craniofacial-microsomia-(CFM)-patients-without-temporomandibular-joint-(TMJ)-dysfunction-(Type-I-IIA)_DOWN	NA	32067	838
+bsdb:39948426/4/1_Hemifacial-microsomia:High-Pruzansky-Kaban-classification-(type)_vs_Low-Pruzansky-Kaban-classification-(type)_UP	NA	482	836
+bsdb:39948426/4/2_Hemifacial-microsomia:High-Pruzansky-Kaban-classification-(type)_vs_Low-Pruzansky-Kaban-classification-(type)_DOWN	NA	838	32257
 bsdb:39948426/5/1_Oxygen-saturation-measurement:Positive-correlation-with-blood-oxygen-saturation-(SpO2)_vs_Negative-correlation-with-blood-oxygen-saturation-(SpO2)_UP	NA	194	32067	32257
 bsdb:39948426/5/2_Oxygen-saturation-measurement:Positive-correlation-with-blood-oxygen-saturation-(SpO2)_vs_Negative-correlation-with-blood-oxygen-saturation-(SpO2)_DOWN	NA	1279
 bsdb:39950489/1/1_Response-to-opioid:Female-offspring-prenatally-exposed-to-opioids-group-(MSAL_F)_vs_Female-offspring-prenatally-exposed-to-saline-group-(CSAL_F)_UP	NA	1578	2039302	1501226	1263
@@ -11411,6 +11412,9 @@ bsdb:41989195/1/1_Cervical-squamous-cell-carcinoma:Women-with-Cervical-Squamous-
 bsdb:41989195/2/1_Cervical-intraepithelial-neoplasia:Women-with-cervical-intraepithelial-neoplasia_vs_Combination-of--women-with-normal-cervical-histology-and-women-with-Cervical-Squamous-Cell-Carcinoma_UP	NA	1380
 bsdb:41989195/3/1_Cervical-squamous-cell-carcinoma,Cervical-intraepithelial-neoplasia:Women-with-normal-cervical-histology_vs_Combination-of-Women-with-cervical-intraepithelial-neoplasia-and-women-with-Cervical-Squamous-Cell-Carcinoma_UP	NA	1578
 bsdb:41989195/4/1_Urinary-pH-measurement:Women-with-normal-cervical-histology-and-abnormal-vaginal-pH-levels_vs_Women-with-normal-cervical-histology-and-normal-vaginal-pH-levels_UP	NA	1375	286	13687	2129	165779
+bsdb:41989195/5/1_Hydrogen-peroxide:Women-with-normal-cervical-histology-and-abnormal-hydrogen-peroxide-levels_vs_Women-with-normal-cervical-histology-and-normal-hydrogen-peroxide-levels_UP	NA	1375	1279	55080	1357	1243	141948	400634	194
+bsdb:41989195/6/1_Urinary-pH-measurement:Women-with-cervical-intraepithelial-neoplasia-and-abnormal-vaginal-pH-levels_vs_Women-with-cervical-intraepithelial-neoplasia-and-normal-vaginal-pH-levels_UP	NA	1375	165779	2701
+bsdb:41989195/7/1_Cervical-intraepithelial-neoplasia:Women-with-cervical-intraepithelial-neoplasia-and-abnormal-hydrogen-peroxide-levels_vs_Women-with-cervical-intraepithelial-neoplasia-and-normal-hydrogen-peroxide-levels_UP	NA	2701	1380	165779	1375
 bsdb:42000796/1/5_Lung-cancer:lung-cancer-patients_vs_Healthy-controls_DOWN	NA	216851	28050	207244	577310
 bsdb:42000796/2/2_Lung-cancer:Lung-cancer-patients_vs_Healthy-controls_DOWN	NA	28050
 bsdb:42010118/1/1_Parkinson's-disease:Parkinson's-disease-(PD)_vs_Healthy-control-(HC)_UP	NA	1427378	239759	2591381	216851	1649459	1392389	2172004

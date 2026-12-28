@@ -1,4 +1,4 @@
-# BugSigDB 2026-12-28_19:02_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
+# BugSigDB 2026-12-28_20:01_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
 bsdb:83/1/1_Obesity:before-surgery_vs_after-surgery_UP	NA	Anaerostipes	Coprococcus	Faecalibacterium	Helicobacter	Dictyostelium	Epidinium
 bsdb:83/1/2_Obesity:before-surgery_vs_after-surgery_DOWN	NA	Citrobacter	Enterobacter	Salmonella	Veillonella	Neurospora
 bsdb:501/1/1_Endometriosis:One-(1)-Stage-III-Endometriosis-patient_vs_Women-scheduled-for-laparoscopic-surgery-for-benign-uterine/-ovarian-conditions-as-well-as-women-with-Stage-I-or-Stage-II-endometriosis_UP	NA	Acetivibrio	Achromobacter	Alkalitalea	Allobaculum	Anaerotruncus	Bacteroides	Butyricicoccus	Coprobacillus	Coprococcus	Flavonifractor	Lactobacillus	Parabacteroides	Propionibacterium	Sneathia	Staphylococcus	Turicibacter
@@ -6450,6 +6450,7 @@ bsdb:37127667/15/1_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_
 bsdb:37127667/15/2_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_DOWN	NA	Actinomyces	Butyrivibrio	Fusobacterium	Granulicatella	Haemophilus	Lachnoanaerobaculum	Neisseria	Oribacterium	Selenomonas	Streptococcus	Tannerella	Capnocytophaga
 bsdb:37127667/16/1_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_UP	NA	Fusobacterium	Streptococcus	Veillonella	Actinomyces	Corynebacterium	Campylobacter	Catonella
 bsdb:37127667/16/2_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_DOWN	NA	Lachnoanaerobaculum	Actinomyces	Mogibacterium	Capnocytophaga	Alloprevotella	Haemophilus	Atopobium
+bsdb:37127667/17/1_Colon-carcinoma:Colon-cancer-cases_vs_Non-cancer-controls_UP	NA	Fusobacterium
 bsdb:37127667/19/1_Breast-cancer:Breast-cancer-cases_vs_Non-cancer-controls_UP	NA	Capnocytophaga
 bsdb:37127667/20/1_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_UP	NA	Gemella	Atopobium	Tannerella	Bergeyella	Fusobacterium
 bsdb:37127667/20/2_Prostate-cancer:Prostate-cancer-cases_vs_Non-cancer-controls_DOWN	NA	Actinomyces	Haemophilus	Lachnoanaerobaculum	Leptotrichia	Neisseria	Selenomonas
@@ -9359,10 +9360,10 @@ bsdb:39944406/5/1_Blastocystis-hominis-infectious-disease:Blastocystis-positive-
 bsdb:39944406/5/2_Blastocystis-hominis-infectious-disease:Blastocystis-positive-individuals_vs_Blastocystis-negative-individuals_DOWN	NA	Bacteroides
 bsdb:39948426/1/1_Hemifacial-microsomia:Craniofacial-microsomia-(CFM)-group_vs_Healthy-control-(Ctrl)_UP	NA	Prevotella	Capnocytophaga	Corynebacterium	Actinomyces	Campylobacter	Rothia
 bsdb:39948426/1/2_Hemifacial-microsomia:Craniofacial-microsomia-(CFM)-group_vs_Healthy-control-(Ctrl)_DOWN	NA	Porphyromonas	Haemophilus	Gemella	Streptococcus
-bsdb:39948426/3/1_Hemifacial-microsomia:Craniofacial-microsomia-(CFM)-patients-with-temporomandibular-joint-(TMJ)-dysfunction-(Type-IIB-III)_vs_Craniofacial-microsomia-(CFM)-patients-without-temporomandibular-joint-(TMJ)-dysfunction-(Type-I-IIA)_UP	NA	Neisseria	Haemophilus	Porphyromonas	Alloprevotella	Actinobacillus	Parabacteroides	Faecalibacterium	Lachnoclostridium
-bsdb:39948426/3/2_Hemifacial-microsomia:Craniofacial-microsomia-(CFM)-patients-with-temporomandibular-joint-(TMJ)-dysfunction-(Type-IIB-III)_vs_Craniofacial-microsomia-(CFM)-patients-without-temporomandibular-joint-(TMJ)-dysfunction-(Type-I-IIA)_DOWN	NA	Leptotrichia	Prevotella
-bsdb:39948426/4/1_Hemifacial-microsomia:Positive-correlation-with-Pruzansky-Kaban-classification-(type)_vs_Negative-correlation-with-Pruzansky-Kaban-classification-(type)_UP	NA	Neisseria	Porphyromonas
-bsdb:39948426/4/2_Hemifacial-microsomia:Positive-correlation-with-Pruzansky-Kaban-classification-(type)_vs_Negative-correlation-with-Pruzansky-Kaban-classification-(type)_DOWN	NA	Prevotella	Kingella
+bsdb:39948426/3/1_Temporomandibular-joint-disorder:Craniofacial-microsomia-(CFM)-patients-with-temporomandibular-joint-(TMJ)-dysfunction-(Type-IIB-III)_vs_Craniofacial-microsomia-(CFM)-patients-without-temporomandibular-joint-(TMJ)-dysfunction-(Type-I-IIA)_UP	NA	Neisseria	Haemophilus	Porphyromonas	Alloprevotella	Actinobacillus	Parabacteroides	Faecalibacterium	Lachnoclostridium
+bsdb:39948426/3/2_Temporomandibular-joint-disorder:Craniofacial-microsomia-(CFM)-patients-with-temporomandibular-joint-(TMJ)-dysfunction-(Type-IIB-III)_vs_Craniofacial-microsomia-(CFM)-patients-without-temporomandibular-joint-(TMJ)-dysfunction-(Type-I-IIA)_DOWN	NA	Leptotrichia	Prevotella
+bsdb:39948426/4/1_Hemifacial-microsomia:High-Pruzansky-Kaban-classification-(type)_vs_Low-Pruzansky-Kaban-classification-(type)_UP	NA	Neisseria	Porphyromonas
+bsdb:39948426/4/2_Hemifacial-microsomia:High-Pruzansky-Kaban-classification-(type)_vs_Low-Pruzansky-Kaban-classification-(type)_DOWN	NA	Prevotella	Kingella
 bsdb:39948426/5/1_Oxygen-saturation-measurement:Positive-correlation-with-blood-oxygen-saturation-(SpO2)_vs_Negative-correlation-with-blood-oxygen-saturation-(SpO2)_UP	NA	Campylobacter	Leptotrichia	Kingella
 bsdb:39948426/5/2_Oxygen-saturation-measurement:Positive-correlation-with-blood-oxygen-saturation-(SpO2)_vs_Negative-correlation-with-blood-oxygen-saturation-(SpO2)_DOWN	NA	Staphylococcus
 bsdb:39950489/1/1_Response-to-opioid:Female-offspring-prenatally-exposed-to-opioids-group-(MSAL_F)_vs_Female-offspring-prenatally-exposed-to-saline-group-(CSAL_F)_UP	NA	Lactobacillus	Monoglobus	Romboutsia	Ruminococcus
@@ -11411,6 +11412,9 @@ bsdb:41989195/1/1_Cervical-squamous-cell-carcinoma:Women-with-Cervical-Squamous-
 bsdb:41989195/2/1_Cervical-intraepithelial-neoplasia:Women-with-cervical-intraepithelial-neoplasia_vs_Combination-of--women-with-normal-cervical-histology-and-women-with-Cervical-Squamous-Cell-Carcinoma_UP	NA	Atopobium
 bsdb:41989195/3/1_Cervical-squamous-cell-carcinoma,Cervical-intraepithelial-neoplasia:Women-with-normal-cervical-histology_vs_Combination-of-Women-with-cervical-intraepithelial-neoplasia-and-women-with-Cervical-Squamous-Cell-Carcinoma_UP	NA	Lactobacillus
 bsdb:41989195/4/1_Urinary-pH-measurement:Women-with-normal-cervical-histology-and-abnormal-vaginal-pH-levels_vs_Women-with-normal-cervical-histology-and-normal-vaginal-pH-levels_UP	NA	Aerococcus	Pseudomonas	Sphingomonas	Ureaplasma	Anaerococcus
+bsdb:41989195/5/1_Hydrogen-peroxide:Women-with-normal-cervical-histology-and-abnormal-hydrogen-peroxide-levels_vs_Women-with-normal-cervical-histology-and-normal-hydrogen-peroxide-levels_UP	NA	Aerococcus	Staphylococcus	Brevibacillus	Lactococcus	Leuconostoc	Thermomonas	Lysinibacillus	Campylobacter
+bsdb:41989195/6/1_Urinary-pH-measurement:Women-with-cervical-intraepithelial-neoplasia-and-abnormal-vaginal-pH-levels_vs_Women-with-cervical-intraepithelial-neoplasia-and-normal-vaginal-pH-levels_UP	NA	Aerococcus	Anaerococcus	Gardnerella
+bsdb:41989195/7/1_Cervical-intraepithelial-neoplasia:Women-with-cervical-intraepithelial-neoplasia-and-abnormal-hydrogen-peroxide-levels_vs_Women-with-cervical-intraepithelial-neoplasia-and-normal-hydrogen-peroxide-levels_UP	NA	Gardnerella	Atopobium	Anaerococcus	Aerococcus
 bsdb:42000796/1/5_Lung-cancer:lung-cancer-patients_vs_Healthy-controls_DOWN	NA	Faecalibacterium	Lachnospira	Anaerostipes	Parasutterella
 bsdb:42000796/2/2_Lung-cancer:Lung-cancer-patients_vs_Healthy-controls_DOWN	NA	Lachnospira
 bsdb:42010118/1/1_Parkinson's-disease:Parkinson's-disease-(PD)_vs_Healthy-control-(HC)_UP	NA	Acetatifactor	Alistipes	Dysosmobacter	Faecalibacterium	Hungatella	Intestinimonas	Lawsonibacter
