@@ -1,4 +1,4 @@
-# BugSigDB 2026-12-29_17:03_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
+# BugSigDB 2026-12-30_21:03_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
 bsdb:83/1/1_Obesity:before-surgery_vs_after-surgery_UP	NA	Anaerostipes	Coprococcus	Faecalibacterium	Helicobacter	Dictyostelium	Epidinium
 bsdb:83/1/2_Obesity:before-surgery_vs_after-surgery_DOWN	NA	Citrobacter	Enterobacter	Salmonella	Veillonella	Neurospora
 bsdb:501/1/1_Endometriosis:One-(1)-Stage-III-Endometriosis-patient_vs_Women-scheduled-for-laparoscopic-surgery-for-benign-uterine/-ovarian-conditions-as-well-as-women-with-Stage-I-or-Stage-II-endometriosis_UP	NA	Acetivibrio	Achromobacter	Alkalitalea	Allobaculum	Anaerotruncus	Bacteroides	Butyricicoccus	Coprobacillus	Coprococcus	Flavonifractor	Lactobacillus	Parabacteroides	Propionibacterium	Sneathia	Staphylococcus	Turicibacter
@@ -716,6 +716,7 @@ bsdb:27912057/2/1_Parkinson's-disease:ASO-mice-with-fecal-microbes-from-Parkinso
 bsdb:27912057/2/2_Parkinson's-disease:ASO-mice-with-fecal-microbes-from-Parkinson’s-disease-patients-(PD)_vs_ASO-mice-with-fecal-microbes-from-healthy-controls-(HC)_DOWN	NA	Butyricicoccus	Clostridium	Roseburia
 bsdb:27988330/1/1_Bipolar-disorder:Bipolar_vs_Healthy-controls_DOWN	NA	Faecalibacterium
 bsdb:28018325/2/1_Cesarean-section:C-section-delivery_vs_vaginal-delivery-after-3-months-of-delivery_DOWN	NA	Lactobacillus
+bsdb:28018325/4/1_Cesarean-section:C-section-delivery_vs_vaginal-delivery_DOWN	NA	Lactobacillus
 bsdb:28035686/1/2_Bipolar-disorder:atypical-antipsychotic-users_vs_non-users_DOWN	NA	Akkermansia
 bsdb:28038683/1/1_Colorectal-adenoma:Conventional-adenoma-cases_vs_Controls_UP	NA	Actinomyces	Corynebacterium	Streptococcus	Peptoniphilus	Dorea	Phascolarctobacterium	Sutterella	Bacillus
 bsdb:28038683/1/2_Colorectal-adenoma:Conventional-adenoma-cases_vs_Controls_DOWN	NA	Coprobacillus
@@ -4547,6 +4548,8 @@ bsdb:34584529/1/2_Pelvic-Inflammatory-Disease:Pelvic-Inflammatory-Disease-(PID)-
 bsdb:34592155/1/1_Aging:Group-2_vs_Group-1-(18–35-years-old)_UP	NA	Actinobacillus	Bacteroides	Escherichia	Lactobacillus
 bsdb:34592155/2/1_Aging:Group-3_vs_Group-1-(18–35-years-old)_UP	NA	Actinobacillus	Lactobacillus	Bacteroides	Escherichia
 bsdb:34592155/3/1_Aging:Group-4_vs_Group-1-(18–35-years-old)_UP	NA	Actinobacillus	Bacteroides	Lactobacillus	Escherichia
+bsdb:34593932/1/1_Cesarean-section:C-section_vs_vaginal-delivery_DOWN	NA	Lactobacillus	Streptococcus	Escherichia	Shigella	Staphylococcus
+bsdb:34593932/1/2_Cesarean-section:C-section_vs_vaginal-delivery_UP	NA	Corynebacterium
 bsdb:34609073/1/1_Cancer:Cachectic-Cancer_vs_Healthy-Controls_UP	NA	Veillonella
 bsdb:34609073/1/2_Cancer:Cachectic-Cancer_vs_Healthy-Controls_DOWN	NA	Peptococcus
 bsdb:34609073/2/1_Cancer:Cachetic-Cancer_vs_Non-Cachectic-Cancer_UP	NA	Veillonella
@@ -4775,7 +4778,7 @@ bsdb:34803023/2/1_Cesarean-section:Cesarean-born-infants-at-Day-7_vs_Vaginally-b
 bsdb:34803023/3/1_Cesarean-section:Cesarean-born-infants-at-Day-1_vs_Vaginally-born-infants-at-Day1_UP	NA	Gemella	Staphylococcus	Streptococcus
 bsdb:34803023/4/1_Cesarean-section:Cesarean-born-infants-at-Day-7_vs_Vaginally-born-infants-at-Day-7_UP	NA	Burkholderia	Rhizobium
 bsdb:34803023/4/2_Cesarean-section:Cesarean-born-infants-at-Day-7_vs_Vaginally-born-infants-at-Day-7_DOWN	NA	Alistipes	Bacteroides	Collinsella	Corynebacterium	Dyadobacter	Parabacteroides	Paludibacter	Pedobacter	Porphyromonas	Prevotella	Akkermansia	Leadbetterella
-bsdb:34803023/5/1_Cesarean-section:Cesarean-born-infants-at-Day-28_vs_Vaginally-born-infants-at-Day-28_UP	NA	Acidovorax	Acinetobacter	Agrobacterium	Arsenophonus	Azotobacter	Bacillus	Burkholderia	Citrobacter	Clostridium	Cronobacter	Cyanothece	Delftia	Dickeya	Erwinia	Mannheimia	Methylobacterium	Paenibacillus	Pantoea	Pectobacterium	Photobacterium	Photorhabdus	Proteus	Providencia	Pseudomonas	Rahnella	Ralstonia	Rhizobium	Rhodobacter	Serratia	Shewanella	Sinorhizobium	Sodalis	Stenotrophomonas	Variovorax	Vibrio	Xanthomonas	Xenorhabdus	Yersinia	Klebsiella	Edwardsiella	Enterobacter	Tolumonas
+bsdb:34803023/5/1_Cesarean-section:Cesarean-born-infants-at-Day-28_vs_Vaginally-born-infants-at-Day-28_UP	NA	Acidovorax	Acinetobacter	Agrobacterium	Arsenophonus	Azotobacter	Bacillus	Burkholderia	Citrobacter	Clostridium	Cronobacter	Cyanothece	Delftia	Dickeya	Erwinia	Mannheimia	Methylobacterium	Paenibacillus	Pantoea	Pectobacterium	Photobacterium	Photorhabdus	Proteus	Providencia	Pseudomonas	Rahnella	Ralstonia	Rhizobium	Rhodobacter	Serratia	Shewanella	Sinorhizobium	Sodalis	Stenotrophomonas	Variovorax	Vibrio	Xanthomonas	Xenorhabdus	Yersinia	Klebsiella	Edwardsiella	Tolumonas	Enterococcus
 bsdb:34803023/5/3_Cesarean-section:Cesarean-born-infants-at-Day-28_vs_Vaginally-born-infants-at-Day-28_DOWN	NA	Akkermansia	Alistipes	Atopobium	Bacteroides	Capnocytophaga	Chitinophaga	Collinsella	Cryptobacterium	Dyadobacter	Leadbetterella	Mobiluncus	Olsenella	Paludibacter	Parabacteroides	Pedobacter	Porphyromonas	Prevotella	Slackia
 bsdb:34809575/1/1_Sample-treatment-protocol:RNAlater---Day-4_vs_RNAlater---Day-0_UP	NA	Collinsella
 bsdb:34809575/2/1_Sample-treatment-protocol:Fecal-occult-blood-test-[FOBT]-cards---Day-0_vs_RNAlater---Day-0_UP	NA	Bifidobacterium	Collinsella	Eggerthella	Enterorhabdus	Senegalimassilia	Lactobacillus	Lactococcus	Streptococcus	Clostridium	Mogibacterium	Anaerostipes	Blautia	Dorea	Fusicatenibacter	Marvinbryantia	Intestinibacter	Romboutsia	Terrisporobacter	Butyricicoccus	Faecalibacterium	Negativibacillus	Ruminococcus	Subdoligranulum	Holdemanella	Solobacterium	Megasphaera	Mitsuokella
@@ -8610,7 +8613,7 @@ bsdb:39387592/2/1_Pancreatic-ductal-adenocarcinoma:Pancreatic-ductal-adenocarcin
 bsdb:39387592/2/2_Pancreatic-ductal-adenocarcinoma:Pancreatic-ductal-adenocarcinoma--(PDAC)_vs_Normal-Adjacent-Tissue-(NAT)_DOWN	NA	Dialister	Limnohabitans	Mycobacterium	Sphingomonas	Streptococcus
 bsdb:39387592/5/1_Cancer-or-benign-tumor:Tumor-Stage-(T)_vs_Node-Stage-(N)_UP	NA	Acidovorax	Faecalibacterium	Friedmanniella	Staphylococcus
 bsdb:39387592/5/2_Cancer-or-benign-tumor:Tumor-Stage-(T)_vs_Node-Stage-(N)_DOWN	NA	Cellulosimicrobium	Dialister	Duncaniella	Limnohabitans	Limosilactobacillus	Mycobacterium	Sphingomonas	Streptococcus
-bsdb:39387928/1/1_Cesarean-section:C-section_vs_vaginal-delivery_UP	NA	Cutibacterium	Paludibacter	Sphingobium	Agathobacter	Escherichia	Shigella	Staphylococcus	Mogibacterium	Dermacoccus	Enterococcus
+bsdb:39387928/1/1_Cesarean-section:C-section_vs_vaginal-delivery_UP	NA	Cutibacterium	Paludibacter	Sphingobium	Agathobacter	Escherichia	Shigella	Staphylococcus	Mogibacterium	Dermacoccus	Enterococcus	Sphingorhabdus
 bsdb:39387928/1/2_Cesarean-section:C-section_vs_vaginal-delivery_DOWN	NA	Oleomonas	Vibrionimonas
 bsdb:39390011/1/5_Crohn's-disease:Patients-with-Crohn’s-disease-(CD)_vs_Healthy-Control-(HC)_DOWN	NA	Agathobacter	Lachnospira	Subdoligranulum	Blautia	Alistipes	Phascolarctobacterium	Fusicatenibacter	Ruminococcus	Barnesiella	Paraprevotella	Butyricicoccus	Ruminiclostridium	Bilophila	Holdemanella	Butyricimonas	Dorea	Romboutsia	Collinsella	Anaerostipes	Odoribacter
 bsdb:39390011/2/1_Ulcerative-colitis:Patients-with-Ulcerative-colitis-(UC)_vs_Healthy-Control-(HC)_UP	NA	Faecalibacterium	Bacteroides	Flavonifractor	Negativibacillus	Faecalitalea	Ruminiclostridium	Dialister
@@ -9307,6 +9310,7 @@ bsdb:39920804/2/1_Clinical-treatment:FMT-EC-challenge-group-(FMT + EC)_vs_En
 bsdb:39920804/2/2_Clinical-treatment:FMT-EC-challenge-group-(FMT + EC)_vs_Enterotoxigenic-Escherichia-coli-(ETEC)-challenge-control-group-(EC)_DOWN	NA	Bifidobacterium	Lactobacillus	Ligilactobacillus	Megasphaera	Mitsuokella	Mogibacterium	Olsenella	Pseudoramibacter	Sharpea	Streptococcus
 bsdb:39920804/3/1_Clinical-treatment:Fecal-microbiota-transplantation-(FMT)-group._vs_Control-group_UP	NA	Acetitomaculum	Acidaminococcus	Dialister	Lactobacillus	Ligilactobacillus	Pseudoramibacter	Pseudoscardovia	Rothia	Shuttleworthella	Solobacterium	Streptococcus	Syntrophococcus
 bsdb:39920804/3/2_Clinical-treatment:Fecal-microbiota-transplantation-(FMT)-group._vs_Control-group_DOWN	NA	Bifidobacterium	Limosilactobacillus	Megasphaera	Mitsuokella	Mogibacterium	Olsenella	Sharpea	Subdoligranulum	Tumebacillus	Veillonella
+bsdb:39927261/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	Rothia
 bsdb:39931171/1/1_Crohn's-disease:Crohn's-disease-(CD)-patients-with-fibrous-stenosis-(Tstr)_vs_Crohn's-disease-(CD)-patients-without-stenosis-(Tnstr)_UP	NA	Corynebacterium	Cuneatibacter	Eisenbergiella	Enterocloster	Flavonifractor	Hungatella	Lachnoclostridium	Thomasclavelia
 bsdb:39931171/1/2_Crohn's-disease:Crohn's-disease-(CD)-patients-with-fibrous-stenosis-(Tstr)_vs_Crohn's-disease-(CD)-patients-without-stenosis-(Tnstr)_DOWN	NA	Clostridioides	Proteus	Streptococcus
 bsdb:39931171/2/1_Crohn's-disease:Crohn's-disease-(CD)-patients-with-fibrous-stenosis-(Tstr)_vs_Crohn's-disease-(CD)-patients-without-stenosis-(Tnstr)_UP	NA	Bacteroides	Enterocloster
@@ -9844,7 +9848,7 @@ bsdb:40366751/11/2_Glucose-tolerance-test:Positive-association-with-oral-glucose
 bsdb:40366751/12/1_Body-mass-index:Positive-association-with-pre-pregnancy-body-mass-index-(BMI)_vs_Negative-association-with-pre-pregnancy-body-mass-index-(BMI)_UP	NA	Megasphaera
 bsdb:40366751/12/2_Body-mass-index:Positive-association-with-pre-pregnancy-body-mass-index-(BMI)_vs_Negative-association-with-pre-pregnancy-body-mass-index-(BMI)_DOWN	NA	Odoribacter
 bsdb:40377305/1/1_Cesarean-section:C-section_vs_Vaginal-delivery_UP	NA	Burkholderia	Caballeronia	Caulobacter	Paraburkholderia	Psychrobacter	Acidaminococcus	Steroidobacter	Undibacterium	Nitrospira	Nocardioides	Jeotgalicoccus	Lachnoclostridium	Opitutus	Bifidobacterium
-bsdb:40377305/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	Akkermansia	Clostridium	Romboutsia	Corynebacterium	Faecalibacterium	Sellimonas	Phascolarctobacterium	Blautia	Leucobacter	Turicibacter	Modestobacter	Agathobacter	Helicobacter	Cutibacterium	Skermanella	Intestinimonas	Lactococcus	Subdoligranulum	Roseburia	Saccharomonospora	Rhodococcus	Negativibacillus	Brachybacterium	Odoribacter	Desulfovibrio	Mucispirillum	Bradyrhizobium	Paludibacter	Tsukamurella	Ruminiclostridium	Micrococcus	Faecalibaculum	Enteractinococcus	Weissella	Enhydrobacter
+bsdb:40377305/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	Streptococcus	Klebsiella	Akkermansia	Clostridium	Romboutsia	Corynebacterium	Faecalibacterium	Sellimonas	Phascolarctobacterium	Blautia	Leucobacter	Turicibacter	Modestobacter	Agathobacter	Helicobacter	Cutibacterium	Skermanella	Intestinimonas	Lactococcus	Subdoligranulum	Roseburia	Saccharomonospora	Rhodococcus	Bacillus	Negativibacillus	Saccharimonas (SeqCode)	Brachybacterium	Odoribacter	Desulfovibrio	Mucispirillum	Bradyrhizobium	Paludibacter	Tsukamurella	Ruminiclostridium	Micrococcus	Haematomicrobium	Faecalibaculum	Enteractinococcus	Weissella	Planktothrix	Enhydrobacter
 bsdb:40377699/1/1_Occupational-lung-disease,Occupational-allergic-alveolitis:healthy-exposed-to-smoke_vs_healthy-controls_UP	NA	Selenomonas
 bsdb:40377699/1/2_Occupational-lung-disease,Occupational-allergic-alveolitis:healthy-exposed-to-smoke_vs_healthy-controls_DOWN	NA	Parvimonas	Fretibacterium
 bsdb:40377699/2/1_Occupational-lung-disease:Sputum-samples-with-macrophage-per-milligram-data-as-covariate_vs_baseline_DOWN	NA	Parvimonas
@@ -10980,9 +10984,7 @@ bsdb:41501629/1/1_Endometrial-cancer,Atypical-Endometrial-Hyperplasia:Endometria
 bsdb:41501629/2/2_Atypical-Endometrial-Hyperplasia,Endometrial-cancer:Normal-/-Healthy-controls-(N)_vs_Endometrial-cancer-+-Atypical-endometrial-hyperplasia-(EC-+-AEH)_UP	NA	Leyella	Gallintestinimicrobium	Pseudogracilibacillus	Dietzia	Caldibacillus	Butyribacter	Campylobacter	Longicatena	Paramuribaculum	Achromobacter	Limosilactobacillus	Duncaniella	Helicobacter
 bsdb:41501629/3/1_Endometrial-cancer,Atypical-Endometrial-Hyperplasia:Atypical-endometrial-hyperplasia-(AEH)_vs_Normal-+-Endometrial-cancer-(N-+-EC)_UP	NA	Escherichia	Akkermansia	Veillonella	Hallella	Lacticaseibacillus	Propionispira	Paraeggerthella	Flavonifractor	Caproicibacterium	Peptoniphilus	Dysgonomonas	Morganella	Megasphaera
 bsdb:41501629/4/1_Endometrial-cancer:Endometrial-cancer-(EC)_vs_Normal-/-Healthy-controls-(N)_UP	NA	Klebsiella	Megamonas	Rothia	Butyrivibrio	Luoshenia
-bsdb:41501629/4/2_Endometrial-cancer:Endometrial-cancer-(EC)_vs_Normal-/-Healthy-controls-(N)_DOWN	NA	Akkermansia	Hallella
 bsdb:41501629/5/1_Atypical-Endometrial-Hyperplasia:Atypical-endometrial-hyperplasia-(AEH)_vs_Normal-(N)_UP	NA	Hallella	Akkermansia	Rothia	Klebsiella
-bsdb:41501629/5/2_Atypical-Endometrial-Hyperplasia:Atypical-endometrial-hyperplasia-(AEH)_vs_Normal-(N)_DOWN	NA	Limosilactobacillus	Lactobacillus	Lachnospira	Roseburia	Gallintestinimicrobium	Duncaniella	Paramuribaculum	Alloprevotella	Prevotellamassilia	Hominimerdicola
 bsdb:41501629/6/1_Endometrial-cancer:Endometrial-cancer-(EC)_vs_Atypical-endometrial-hyperplasia-(AEH)_UP	NA	Klebsiella	Megamonas	Butyrivibrio	Luoshenia
 bsdb:41501629/6/2_Endometrial-cancer:Endometrial-cancer-(EC)_vs_Atypical-endometrial-hyperplasia-(AEH)_DOWN	NA	Hallella	Akkermansia
 bsdb:41510046/1/1_Type-II-diabetes-mellitus:Type-2-diabetes-mellitus_vs_Healthy-controls_UP	NA	Lactobacillus
@@ -11668,7 +11670,7 @@ bsdb:10.3389 fevo.2022.742369/1/1_Exposure:Migrant-geese_vs_Urban-resident-geese
 bsdb:10.53388 2025825001/1/1_Triple-negative-breast-cancer:TNBC-tumor-tissues_vs_adjacent-non-cancerous-tissues_UP	NA	Flavobacterium	Renibacterium
 bsdb:10.5812 jjm-132246/1/2_Rosacea:Rosacea-patients_vs_Healthy-controls_DOWN	NA	Clostridium	Campylobacter	Dialister	Pseudoxanthomonas	Halomonas	Dermabacter	Anaerococcus	Kocuria	Peptoniphilus	Corynebacterium	Finegoldia
 bsdb:10.3390 applmicrobiol5040141/1/2_Obesity:Obese_vs_Non-obese_DOWN	NA	Lachnospira	Roseburia
-bsdb:10.3390 microbiolres17090164/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	Neisseria	Sneathia	Sphingomonas	Paracoccus	Gardnerella	Kocuria	Cutibacterium	Brevundimonas	Escherichia	Shigella
+bsdb:10.3390 microbiolres17090164/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	Streptococcus	Neisseria	Sneathia	Sphingomonas	Paracoccus	Gardnerella	Kocuria	Cutibacterium	Brevundimonas	Escherichia	Shigella
 bsdb:10.31083 CEOG44510/1/2_Gestational-diabetes:Gestational-diabetes-mellitus-(GDM)_vs_Healthy-pregnant-controls-(CON)_DOWN	NA	Bifidobacterium	Collinsella	Enterococcus
 bsdb:10.1038 s41598-026-75131-w/1/2_Mastitis:Lactational-mastitis-in-remission-(LMR)_vs_Control-(Ctrl)_DOWN	NA	Peribacillus	Klebsiella	Sporosarcina
 bsdb:10.3389 fevo.2022.742369/1/2_Exposure:Migrant-geese_vs_Urban-resident-geese_DOWN	NA	Turicibacter	Candidatus Epulonipiscium	Terrisporobacter

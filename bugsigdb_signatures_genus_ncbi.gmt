@@ -1,4 +1,4 @@
-# BugSigDB 2026-12-29_17:03_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
+# BugSigDB 2026-12-30_21:03_UTC, License: Creative Commons Attribution 4.0 International, URL: https://bugsigdb.org
 bsdb:83/1/1_Obesity:before-surgery_vs_after-surgery_UP	NA	469	207244	29521	33042	3569723	216851	832	848	209	1578	171	2742598	1763	53460	3236654	1279	499	157	3025755	5782	40637
 bsdb:83/1/2_Obesity:before-surgery_vs_after-surgery_DOWN	NA	544	547	590	620	29465	5140
 bsdb:84/1/1_Obesity:after-surgery_vs_lean-controls_UP	NA	547	29465	620
@@ -883,6 +883,7 @@ bsdb:27988330/1/1_Bipolar-disorder:Bipolar_vs_Healthy-controls_DOWN	NA	216851
 bsdb:28018325/1/1_Cesarean-section:C-section-delivery_vs_vaginal-delivery-after-7-days-of-delivery_DOWN	NA	1578
 bsdb:28018325/2/1_Cesarean-section:C-section-delivery_vs_vaginal-delivery-after-3-months-of-delivery_DOWN	NA	1578
 bsdb:28018325/3/1_Cesarean-section:C-section-delivery_vs_vaginal-delivery-after-6-months-of-delivery_DOWN	NA	2742598
+bsdb:28018325/4/1_Cesarean-section:C-section-delivery_vs_vaginal-delivery_DOWN	NA	1578
 bsdb:28035686/1/2_Bipolar-disorder:atypical-antipsychotic-users_vs_non-users_DOWN	NA	239934
 bsdb:28038683/1/1_Colorectal-adenoma:Conventional-adenoma-cases_vs_Controls_UP	NA	1654	1716	1301	162289	189330	33024	40544	2759736	1386
 bsdb:28038683/1/2_Colorectal-adenoma:Conventional-adenoma-cases_vs_Controls_DOWN	NA	100883
@@ -5334,6 +5335,8 @@ bsdb:34584529/1/2_Pelvic-Inflammatory-Disease:Pelvic-Inflammatory-Disease-(PID)-
 bsdb:34592155/1/1_Aging:Group-2_vs_Group-1-(18–35-years-old)_UP	NA	713	816	561	1578
 bsdb:34592155/2/1_Aging:Group-3_vs_Group-1-(18–35-years-old)_UP	NA	713	1578	816	561
 bsdb:34592155/3/1_Aging:Group-4_vs_Group-1-(18–35-years-old)_UP	NA	713	816	1578	561
+bsdb:34593932/1/1_Cesarean-section:C-section_vs_vaginal-delivery_DOWN	NA	1578	1301	561	620	1279
+bsdb:34593932/1/2_Cesarean-section:C-section_vs_vaginal-delivery_UP	NA	1716
 bsdb:34609073/1/1_Cancer:Cachectic-Cancer_vs_Healthy-Controls_UP	NA	29465
 bsdb:34609073/1/2_Cancer:Cachectic-Cancer_vs_Healthy-Controls_DOWN	NA	2740
 bsdb:34609073/2/1_Cancer:Cachetic-Cancer_vs_Non-Cachectic-Cancer_UP	NA	29465
@@ -5589,7 +5592,7 @@ bsdb:34803023/3/1_Cesarean-section:Cesarean-born-infants-at-Day-1_vs_Vaginally-b
 bsdb:34803023/4/1_Cesarean-section:Cesarean-born-infants-at-Day-7_vs_Vaginally-born-infants-at-Day-7_UP	NA	32008	379	46123	469	713	357	1386	1485	80865	204037	547	1350	551	570	117563	75984	53335	122277	657	583	48736	613	40323	43947	662	626	629	3701761	352	2800373	1822464	2759736	34037
 bsdb:34803023/4/2_Cesarean-section:Cesarean-born-infants-at-Day-7_vs_Vaginally-born-infants-at-Day-7_DOWN	NA	239759	816	102106	1716	120831	375288	346096	84567	836	838	239934	1678	319458	909656	558436	2974257
 bsdb:34803023/5/1_Cesarean-section:Cesarean-born-infants-at-Day-28_vs_Vaginally-born-infants-at-Day-28_UP	NA	12916	469	357	637	352	1386	32008	544	1485	413496	43988	80865	204037	551	75984	407	44249	53335	122277	657	29487	583	586	286	34037	48736	379	1060	613	22	28105	84565	40323	34072	662	338	626	629	713	642	3701761	2800373	1822464	1649459	698776	635	570	547	1350	1637	590	43947	29465
-bsdb:34803023/5/3_Cesarean-section:Cesarean-born-infants-at-Day-28_vs_Vaginally-born-infants-at-Day-28_DOWN	NA	239934	239759	1380	816	1016	79328	102106	84162	120831	319458	2050	133925	346096	375288	84567	836	838	84108	909656	2974257	558436	1678	2974251	1283313
+bsdb:34803023/5/3_Cesarean-section:Cesarean-born-infants-at-Day-28_vs_Vaginally-born-infants-at-Day-28_DOWN	NA	239934	239759	1380	816	1016	79328	102106	84162	120831	319458	2050	133925	346096	375288	84567	836	838	84108	909656	2974257	558436	1678	2974251	1283313	906
 bsdb:34809575/1/1_Sample-treatment-protocol:RNAlater---Day-4_vs_RNAlater---Day-0_UP	NA	102106
 bsdb:34809575/2/1_Sample-treatment-protocol:Fecal-occult-blood-test-[FOBT]-cards---Day-0_vs_RNAlater---Day-0_UP	NA	1678	102106	84111	580024	1473205	1578	1357	1301	1485	86331	207244	572511	189330	1407607	248744	2569097	1730	1263	2316020	1505657	1501226	1505652	580596	216851	1980693	292632	1573535	123375	906	52225
 bsdb:34809575/2/2_Sample-treatment-protocol:Fecal-occult-blood-test-[FOBT]-cards---Day-0_vs_RNAlater---Day-0_DOWN	NA	816	397864	574697	283168	1283313	239759	375288	830	28050	1730	1470353	459786	2152	172900	35832	872	83770	577310	40544
@@ -10714,7 +10717,7 @@ bsdb:39256724/5/1_Colorectal-cancer:Stool,-colorectal-cancer-(S-C)_vs_Stool,-hea
 bsdb:39256724/6/1_Diabetes-mellitus:Stool,-diabetes-mellitus-(S-M)_vs_Stool,-healthy-individuals-(S-N)_DOWN	NA	1501226
 bsdb:39266570/1/1_Lower-respiratory-tract-disease:Lower-respiratory-tract-infections-(LRTIs)_vs_Non-lower-respiratory-tract-infections-(LRTIs)_UP	NA	469	5052	1716	724	570	475	4753	286	1301	2038
 bsdb:39266570/1/2_Lower-respiratory-tract-disease:Lower-respiratory-tract-infections-(LRTIs)_vs_Non-lower-respiratory-tract-infections-(LRTIs)_DOWN	NA	2767322	1716	44259	836	157	32067
-bsdb:39268487/1/1_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	816	909656	561
+bsdb:39268487/1/1_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	1485	816	909656	561
 bsdb:39268487/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_UP	NA	1485	29465	1279
 bsdb:39277573/1/1_Breastfeeding-duration:Infants-who-are-breast-fed_vs_Infants-who-are-not-breast-fed_UP	NA	1678	1301	1350
 bsdb:39277573/1/2_Breastfeeding-duration:Infants-who-are-breast-fed_vs_Infants-who-are-not-breast-fed_DOWN	NA	570	2719313	816	2941495	2974251	848	1678	1870884	1485	1505657	239934	2316020	724	1506553	189330	572511	3025755	547	1283313	1357
@@ -10859,7 +10862,7 @@ bsdb:39387592/3/1_M1-distant-metastasis-stage:M1-stage-(Increased)_vs_M1-stage-(
 bsdb:39387592/3/2_M1-distant-metastasis-stage:M1-stage-(Increased)_vs_M1-stage-(Decreased)_DOWN	NA	286
 bsdb:39387592/5/1_Cancer-or-benign-tumor:Tumor-Stage-(T)_vs_Node-Stage-(N)_UP	NA	12916	216851	1729679	53387	1279
 bsdb:39387592/5/2_Cancer-or-benign-tumor:Tumor-Stage-(T)_vs_Node-Stage-(N)_DOWN	NA	12916	239759	1386	157920	39948	2518495	561	53457	665874	2742598	83614	1763	2126281	265	838	13687	1301
-bsdb:39387928/1/1_Cesarean-section:C-section_vs_vaginal-delivery_UP	NA	1912216	346096	165695	1766253	561	620	1279	86331	57495	1350
+bsdb:39387928/1/1_Cesarean-section:C-section_vs_vaginal-delivery_UP	NA	1912216	346096	165695	1766253	561	620	1279	86331	57495	1350	1434046
 bsdb:39387928/1/2_Cesarean-section:C-section_vs_vaginal-delivery_DOWN	NA	217063	1649511
 bsdb:39390011/1/5_Crohn's-disease:Patients-with-Crohn’s-disease-(CD)_vs_Healthy-Control-(HC)_DOWN	NA	1766253	28050	292632	572511	239759	33024	1407607	1263	397864	577309	580596	1508657	35832	1573535	574697	189330	1501226	102106	207244	1485	283168
 bsdb:39390011/2/1_Ulcerative-colitis:Patients-with-Ulcerative-colitis-(UC)_vs_Healthy-Control-(HC)_UP	NA	216851	816	946234	1980693	1573534	1508657	39948
@@ -11784,8 +11787,8 @@ bsdb:39920804/2/1_Clinical-treatment:FMT-EC-challenge-group-(FMT + EC)_vs_En
 bsdb:39920804/2/2_Clinical-treatment:FMT-EC-challenge-group-(FMT + EC)_vs_Enterotoxigenic-Escherichia-coli-(ETEC)-challenge-control-group-(EC)_DOWN	NA	1678	1578	2767887	906	52225	86331	133925	113286	519427	1301
 bsdb:39920804/3/1_Clinical-treatment:Fecal-microbiota-transplantation-(FMT)-group._vs_Control-group_UP	NA	31980	904	39948	1578	2767887	113286	1302778	508215	177971	123375	1301	84036
 bsdb:39920804/3/2_Clinical-treatment:Fecal-microbiota-transplantation-(FMT)-group._vs_Control-group_DOWN	NA	1678	2742598	906	52225	86331	133925	519427	292632	432330	29465	1263	44471
-bsdb:39927261/1/1_Cesarean-section:C-section_vs_Vaginal-delivery_UP	NA	222	357	469	286	13687	1279	1301
-bsdb:39927261/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	561	620
+bsdb:39927261/1/1_Cesarean-section:C-section_vs_Vaginal-delivery_UP	NA	222	469	357	41275	378210	59732	286	13687	1279	1301
+bsdb:39927261/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	561	32207	620
 bsdb:39931171/1/1_Crohn's-disease:Crohn's-disease-(CD)-patients-with-fibrous-stenosis-(Tstr)_vs_Crohn's-disease-(CD)-patients-without-stenosis-(Tnstr)_UP	NA	1485	1716	1918450	1432051	2719313	946234	1649459	1506553	3025755	2941495
 bsdb:39931171/1/2_Crohn's-disease:Crohn's-disease-(CD)-patients-with-fibrous-stenosis-(Tstr)_vs_Crohn's-disease-(CD)-patients-without-stenosis-(Tnstr)_DOWN	NA	1870884	583	1301
 bsdb:39931171/2/1_Crohn's-disease:Crohn's-disease-(CD)-patients-with-fibrous-stenosis-(Tstr)_vs_Crohn's-disease-(CD)-patients-without-stenosis-(Tnstr)_UP	NA	816	2719313
@@ -12464,7 +12467,7 @@ bsdb:40366751/11/2_Glucose-tolerance-test:Positive-association-with-oral-glucose
 bsdb:40366751/12/1_Body-mass-index:Positive-association-with-pre-pregnancy-body-mass-index-(BMI)_vs_Negative-association-with-pre-pregnancy-body-mass-index-(BMI)_UP	NA	906
 bsdb:40366751/12/2_Body-mass-index:Positive-association-with-pre-pregnancy-body-mass-index-(BMI)_vs_Negative-association-with-pre-pregnancy-body-mass-index-(BMI)_DOWN	NA	283168
 bsdb:40377305/1/1_Cesarean-section:C-section_vs_Vaginal-delivery_UP	NA	32008	1827195	75	1822464	497	904	469322	401469	1234	1839	227979	1506553	178440	1678
-bsdb:40377305/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	239934	1485	1501226	1716	216851	1769710	33024	40323	572511	55968	191303	88138	1766253	209	1912216	204447	1392389	1357	292632	841	1851	1827	1980693	43668	283168	872	248038	374	346096	2060	1508657	1269	1729679	1164863	46255	212791
+bsdb:40377305/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	1301	570	239934	407	1485	1501226	1716	216851	1769710	33024	40323	572511	55968	191303	88138	1766253	209	1912216	204447	1392389	1357	292632	841	1851	1827	1386	1980693	1331051	43668	283168	872	248038	374	346096	2060	1508657	1269	1930924	1729679	1164863	46255	54304	212791	1604696
 bsdb:40377699/1/1_Occupational-lung-disease,Occupational-allergic-alveolitis:healthy-exposed-to-smoke_vs_healthy-controls_UP	NA	970	724
 bsdb:40377699/1/2_Occupational-lung-disease,Occupational-allergic-alveolitis:healthy-exposed-to-smoke_vs_healthy-controls_DOWN	NA	543311	836	482	1434006
 bsdb:40377699/2/1_Occupational-lung-disease:Sputum-samples-with-macrophage-per-milligram-data-as-covariate_vs_baseline_DOWN	NA	838	543311
@@ -14028,9 +14031,7 @@ bsdb:41501629/1/1_Endometrial-cancer,Atypical-Endometrial-Hyperplasia:Endometria
 bsdb:41501629/2/2_Atypical-Endometrial-Hyperplasia,Endometrial-cancer:Normal-/-Healthy-controls-(N)_vs_Endometrial-cancer-+-Atypical-endometrial-hyperplasia-(EC-+-AEH)_UP	NA	2974265	2981633	1494958	37914	1276290	2822463	194	1918536	2518497	222	2742598	2518495	209
 bsdb:41501629/3/1_Endometrial-cancer,Atypical-Endometrial-Hyperplasia:Atypical-endometrial-hyperplasia-(AEH)_vs_Normal-+-Endometrial-cancer-(N-+-EC)_UP	NA	561	239934	29465	52228	2759736	84034	651554	946234	2834348	162289	156973	581	906
 bsdb:41501629/4/1_Endometrial-cancer:Endometrial-cancer-(EC)_vs_Normal-/-Healthy-controls-(N)_UP	NA	570	158846	32207	830	2944144
-bsdb:41501629/4/2_Endometrial-cancer:Endometrial-cancer-(EC)_vs_Normal-/-Healthy-controls-(N)_DOWN	NA	239934	52228
 bsdb:41501629/5/1_Atypical-Endometrial-Hyperplasia:Atypical-endometrial-hyperplasia-(AEH)_vs_Normal-(N)_UP	NA	52228	239934	32207	570
-bsdb:41501629/5/2_Atypical-Endometrial-Hyperplasia:Atypical-endometrial-hyperplasia-(AEH)_vs_Normal-(N)_DOWN	NA	2742598	1578	28050	841	2981633	2518495	2518497	1283313	1926672	2981634
 bsdb:41501629/6/1_Endometrial-cancer:Endometrial-cancer-(EC)_vs_Atypical-endometrial-hyperplasia-(AEH)_UP	NA	570	158846	830	2944144
 bsdb:41501629/6/2_Endometrial-cancer:Endometrial-cancer-(EC)_vs_Atypical-endometrial-hyperplasia-(AEH)_DOWN	NA	52228	239934
 bsdb:41510046/1/1_Type-II-diabetes-mellitus:Type-2-diabetes-mellitus_vs_Healthy-controls_UP	NA	1578
@@ -14816,10 +14817,10 @@ bsdb:42203854/2/1_Pregnancy:Pregnant-women_vs_Non-Pregnant-women-(Menstrual-phas
 bsdb:42203854/2/2_Pregnancy:Pregnant-women_vs_Non-Pregnant-women-(Menstrual-phase)_DOWN	NA	848
 bsdb:42203854/3/1_Pregnancy:Pregnant-women_vs_Non-Pregnant-women_UP	NA	836	2529408	195950
 bsdb:42203854/3/2_Pregnancy:Pregnant-women_vs_Non-Pregnant-women_DOWN	NA	1016	538
-bsdb:42220947/1/1_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	1301	561	397864	570	588605	577310
-bsdb:42220947/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_UP	NA	165696	841	204475
+bsdb:42220947/1/1_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	1301	561	397864	570	909656	588605	577310
+bsdb:42220947/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_UP	NA	165696	841	204475	407
 bsdb:42220947/2/1_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	561
-bsdb:42220947/2/2_Cesarean-section:C-section_vs_Vaginal-delivery_UP	NA	286	1279	1357	407	1301	1350	165696	572511
+bsdb:42220947/2/2_Cesarean-section:C-section_vs_Vaginal-delivery_UP	NA	286	1279	1357	407	1301	106589	1350	165696	816	572511	2316020
 bsdb:42263077/1/1_Polycystic-ovary-syndrome:Polycystic-ovary-syndrome-(PCOS)_vs_Healthy-controls-(H)_UP	NA	848	2767887	2767876	2742598	2767890	2767842
 bsdb:42263077/1/2_Polycystic-ovary-syndrome:Polycystic-ovary-syndrome-(PCOS)_vs_Healthy-controls-(H)_DOWN	NA	165779
 bsdb:42263077/2/1_Overweight-body-mass-index-status:Polycystic-ovary-syndrome-(PCOS)---Overweight-(PCOS_O)_vs_Polycystic-ovary-syndrome-(PCOS)---Normal-weight-(PCOS_N)_UP	NA	165779	1301	1870884	194	848	1386	227979	1506553	1161127	45669	39948
@@ -14930,7 +14931,7 @@ bsdb:42420265/3/1_Coinfection:Positive-association-with-Charlson-Comorbidity-Ind
 bsdb:42420265/3/2_Coinfection:Positive-association-with-Charlson-Comorbidity-Index-(CCI)_vs_Negative-association-with-Charlson-Comorbidity-Index-(CCI)_DOWN	NA	2678885
 bsdb:42463816/1/1_Colorectal-cancer:Colorectal-cancer-(CRC)-patients-(Cohort-1)_vs_Healthy-relatives-(Cohort-2)_UP	NA	1257	570	1301	117563	543311	588605	39948	29465	724	848	3705180	40544	1980697	846	482	561	2802295	872	194	150022	162289	165779
 bsdb:42463816/1/2_Colorectal-cancer:Colorectal-cancer-(CRC)-patients-(Cohort-1)_vs_Healthy-relatives-(Cohort-2)_DOWN	NA	580596	216851	1918450	572511	1766253	61170	191303	292635	28050	1301	35829	1926667	2591381	459786	1928820	1730	1505657	1926556	1501226	1505652	1649459	1485	52784	1924093	244127	1738645	946234	204475	1892380	1924105	100175	1017280	1905344	44748	2048137	207244	43996	2005355	1407607	588605	2039240	3570277	3569723	189330	1432051	2316020	2005359	1506553	2941495	841	2719313	2719231
-bsdb:42463816/2/1_Colorectal-cancer:Colorectal-cancer-(CRC)-patients-(Cohort-1)_vs_Independent-healthy-individuals-(Cohort-3)_UP	NA	561	1257	117563	543311	2039240	1926667	588605	848	292635	1301	39948	29465
+bsdb:42463816/2/1_Colorectal-cancer:Colorectal-cancer-(CRC)-patients-(Cohort-1)_vs_Independent-healthy-individuals-(Cohort-3)_UP	NA	561	1257	117563	543311	2039240	1926667	588605	848	292635	1301	39948	29465	194	872	2802295	3705180	570	482	846	1980697	40544	150022	162289	165779
 bsdb:42463816/2/2_Colorectal-cancer:Colorectal-cancer-(CRC)-patients-(Cohort-1)_vs_Independent-healthy-individuals-(Cohort-3)_DOWN	NA	572511	1407607	2569097	1730	1918450	397864	28050	216851
 bsdb:42463816/3/1_Colorectal-cancer:Colorectal-cancer-(CRC)-patients-(Cohort-1)_vs_Healthy-relatives-(Cohort-2)_UP	NA	848	1257	39948
 bsdb:42463816/4/1_Colorectal-cancer:Colorectal-cancer-(CRC)-patients-(Cohort-1)_vs_Independent-healthy-individuals-(Cohort-3)_UP	NA	848	1257	39948
@@ -15187,7 +15188,7 @@ bsdb:10.3389 fevo.2022.742369/1/1_Exposure:Migrant-geese_vs_Urban-resident-geese
 bsdb:10.53388 2025825001/1/1_Triple-negative-breast-cancer:TNBC-tumor-tissues_vs_adjacent-non-cancerous-tissues_UP	NA	237	1645
 bsdb:10.5812 jjm-132246/1/2_Rosacea:Rosacea-patients_vs_Healthy-controls_DOWN	NA	1485	100132	194	39948	83618	2745	36739	165779	57493	162289	1716	150022
 bsdb:10.3390 applmicrobiol5040141/1/2_Obesity:Obese_vs_Non-obese_DOWN	NA	28050	841
-bsdb:10.3390 microbiolres17090164/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	482	168808	13687	265	2701	57493	1912216	41275	561	620
+bsdb:10.3390 microbiolres17090164/1/2_Cesarean-section:C-section_vs_Vaginal-delivery_DOWN	NA	1301	482	168808	13687	265	2701	57493	1912216	41275	561	620
 bsdb:10.31083 CEOG44510/1/2_Gestational-diabetes:Gestational-diabetes-mellitus-(GDM)_vs_Healthy-pregnant-controls-(CON)_DOWN	NA	1678	102106	1350
 bsdb:10.1038 s41598-026-75131-w/1/2_Mastitis:Lactational-mastitis-in-remission-(LMR)_vs_Control-(Ctrl)_DOWN	NA	2675229	570	1569
 bsdb:10.3389 fevo.2022.742369/1/2_Exposure:Migrant-geese_vs_Urban-resident-geese_DOWN	NA	698776	191303	2383	1505652
