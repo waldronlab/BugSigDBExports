@@ -56,6 +56,19 @@ test_that("keptProblems finds empty NCBI ID entries anywhere in the list", {
     expect_equal(flagged(keptProblems(b), "empty_ncbi_id")$item, c("1/1", "1/2", "1/3"))
 })
 
+test_that("keptProblems doesn't count a subfamily written as s__ as a species", {
+    # viruses have no domain; the subfamily prefix is s__ (bugsigdb.org export)
+    ids <- paste("2731360|2731618|2731619|1978007|2942964|2942972|2948652",
+                 "2|1783272|1239|186801|3085636|186803|207244|649756", sep = ";")
+    mp <- paste(paste0("k__Heunggongvirae|p__Uroviricota|c__Caudoviricetes|o__Crassvirales|",
+                       "f__Intestiviridae|s__Crudevirinae|g__Carjivirus"),
+                paste0("d__Bacteria|k__Bacillati|p__Bacillota|c__Clostridia|o__Lachnospirales|",
+                       "f__Lachnospiraceae|g__Anaerostipes|s__Anaerostipes hadrus"), sep = ",")
+    b <- rbind(mk("1", 1, 1, "increased", ids, mp), mk("1", 1, 2, "decreased", ids, mp))
+    k <- flagged(keptProblems(b), "both_directions")
+    expect_equal(k$detail, "2 taxa, 1 species: Carjivirus, Anaerostipes hadrus")
+})
+
 test_that("keptProblems tolerates misaligned ID and name lists", {
     b <- rbind(mk("1", 1, 1, "increased", "1|2;7", "k__A"),
                mk("1", 1, 2, "decreased", "1|2", "k__A,k__B"))
